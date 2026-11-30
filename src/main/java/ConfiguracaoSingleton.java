@@ -76,6 +76,7 @@ public final class ConfiguracaoSingleton {
     }
 
     private static class Holder {
+        // O carregamento ocorre na primeira chamada e a inicializacao da classe e segura entre threads.
         private static final ConfiguracaoSingleton INSTANCE = new ConfiguracaoSingleton();
     }
 }

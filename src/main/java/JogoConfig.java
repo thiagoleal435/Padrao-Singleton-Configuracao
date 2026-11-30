@@ -1,4 +1,5 @@
 public final class JogoConfig {
+    // Campos imutaveis para que todas as chamadas compartilhem os mesmos dados carregados.
     private final long appId;
     private final String userName;
     private final String language;
@@ -55,6 +56,7 @@ public final class JogoConfig {
 
     @Override
     public String toString() {
+        // Mantem a representacao impressa no mesmo formato chave=valor do arquivo.
         return "AppId=" + appId + '\n'
                 + "UserName=" + userName + '\n'
                 + "Language=" + language + '\n'
@@ -73,6 +75,7 @@ public final class JogoConfig {
     }
 
     private static int asConfigValue(boolean value) {
+        // O arquivo usa 0 e 1 em vez dos literais true e false.
         return value ? 1 : 0;
     }
 }
